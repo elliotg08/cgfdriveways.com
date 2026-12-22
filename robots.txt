@@ -1,0 +1,4 @@
+User-agent: Googlebot
+Disallow: /images/1920x1080.png
+Disallow: /images/about.jpg
+Disallow: /images/hero.jpg

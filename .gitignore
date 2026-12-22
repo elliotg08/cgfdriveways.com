@@ -1,0 +1,6 @@
+vendor/
+.env
+.htpasswd
+site.tar.xz
+*.log
+.DS_Store

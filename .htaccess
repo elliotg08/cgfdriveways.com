@@ -1,0 +1,16 @@
+#AuthType Basic
+#AuthName "Site is under development"
+#AuthUserFile /var/www/cgfdriveways.com/.htpasswd
+#Require valid-user
+
+RewriteEngine On
+
+RewriteCond %{HTTP_HOST} !^www\.cgfdriveways\.com$ [NC]
+RewriteRule ^(.*)$ https://www.cgfdriveways.com/$1 [R=301,L]
+
+Options All -Indexes
+
+ErrorDocument 404 /404/
+ErrorDocument 403 /404/
+
+RewriteRule ^products\.json$ /404/ [R=301,L]
